@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 2accfe6caf71d4048b6a973eef73a8f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3698329810308804499
+    second: collection-mixed-pixelated-fruits_0
+  - first:
+      213: -2446756103389690206
+    second: collection-mixed-pixelated-fruits_1
+  - first:
+      213: 6080815262466688548
+    second: collection-mixed-pixelated-fruits_2
+  - first:
+      213: 8530728313650953033
+    second: collection-mixed-pixelated-fruits_3
+  - first:
+      213: -910204394974149042
+    second: collection-mixed-pixelated-fruits_4
+  - first:
+      213: 5555330865930425206
+    second: collection-mixed-pixelated-fruits_5
+  - first:
+      213: 231130551337898021
+    second: collection-mixed-pixelated-fruits_6
+  - first:
+      213: 6482316132522827545
+    second: collection-mixed-pixelated-fruits_7
+  - first:
+      213: 4934420535436575381
+    second: collection-mixed-pixelated-fruits_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_0
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1411
+        width: 287
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fa1bd2e5b135330800000000000000
+      internalID: 3698329810308804499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_1
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1411
+        width: 371
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6407599406b0ed0800000000000000
+      internalID: -2446756103389690206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_2
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1410
+        width: 371
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426c9108345636450800000000000000
+      internalID: 6080815262466688548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_3
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 783
+        width: 259
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b388a143c336670800000000000000
+      internalID: 8530728313650953033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_4
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 802
+        width: 314
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46019cdced4e53f0800000000000000
+      internalID: -910204394974149042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_5
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 769
+        width: 258
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673db893dff781d40800000000000000
+      internalID: 5555330865930425206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_6
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 227
+        width: 258
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5205c390304253300800000000000000
+      internalID: 231130551337898021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_7
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 226
+        width: 286
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f9ec08d20d5f950800000000000000
+      internalID: 6482316132522827545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collection-mixed-pixelated-fruits_8
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 237
+        width: 258
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592071355559a7440800000000000000
+      internalID: 4934420535436575381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      collection-mixed-pixelated-fruits_0: 3698329810308804499
+      collection-mixed-pixelated-fruits_1: -2446756103389690206
+      collection-mixed-pixelated-fruits_2: 6080815262466688548
+      collection-mixed-pixelated-fruits_3: 8530728313650953033
+      collection-mixed-pixelated-fruits_4: -910204394974149042
+      collection-mixed-pixelated-fruits_5: 5555330865930425206
+      collection-mixed-pixelated-fruits_6: 231130551337898021
+      collection-mixed-pixelated-fruits_7: 6482316132522827545
+      collection-mixed-pixelated-fruits_8: 4934420535436575381
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
